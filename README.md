@@ -4,7 +4,7 @@
   <p><strong>Native macOS storage inspector, app uninstaller, PDF Studio, print layout, and media toolkit.</strong></p>
 
   <p>
-    <a href="https://reclaim.pages.dev"><strong>Website</strong></a> ·
+    <a href="https://reclaimmac.pages.dev"><strong>Website</strong></a> ·
     <a href="https://github.com/exitliquid1ty/reclaim/releases/latest"><strong>Download</strong></a> ·
     <a href="https://polar.sh/reclaim/portal"><strong>Manage License</strong></a> ·
     <a href="https://github.com/exitliquid1ty/reclaim/issues"><strong>Report a Bug</strong></a>
@@ -56,7 +56,7 @@ Every new Mac starts with a **7-day full-feature trial** (no credit card require
 | **Monthly** | **$3.99 / mo** | ₹299 · €3.99 · £2.99 | All tools, updates, 1 Mac per key |
 | **Yearly** *(Save 37%)* | **$29.99 / yr** | ₹2,299 · €29.99 · £24.99 | All tools, priority updates, 1 Mac per key |
 
-- Checkout & tax handling via [Polar.sh](https://reclaim.pages.dev/#pricing)
+- Checkout & tax handling via [Polar.sh](https://reclaimmac.pages.dev/#pricing)
 - Move Macs anytime via **Settings → License → Deactivate This Mac**
 - Manage billing & invoices in the [Customer Portal](https://polar.sh/reclaim/portal)
 
