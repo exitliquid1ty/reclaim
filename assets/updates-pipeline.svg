@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 190" width="1160" height="190" role="img" aria-label="Sparkle 2 Ed25519 Signed Auto-Update Pipeline">
+  <defs>
+    <linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0fd8c4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8bfbe2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0fd8c4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1158" height="188" rx="22" fill="url(#ubg)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="44" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em" fill="#8b95a5">SPARKLE 2 · ED25519 SIGNED OVER-THE-AIR UPDATES</text>
+
+  <!-- Connector rail -->
+  <line x1="165" y1="104" x2="995" y2="104" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="302" cy="104" r="5" fill="#70fbe2">
+    <animate attributeName="cx" values="165;995" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif">
+    <!-- Node 1 -->
+    <g transform="translate(44, 62)">
+      <rect width="240" height="84" rx="14" fill="#12141a" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="18" y="30" font-size="11" font-weight="700" fill="#5cead4">01 · FEED</text>
+      <text x="18" y="52" font-size="15" font-weight="650" fill="#f3f5fa">GitHub appcast.xml</text>
+      <text x="18" y="70" font-size="11.5" fill="#8b95a5">Checked silently in background</text>
+    </g>
+
+    <!-- Node 2 -->
+    <g transform="translate(321, 62)">
+      <rect width="240" height="84" rx="14" fill="#12141a" stroke="#0fd8c4" stroke-opacity="0.34"/>
+      <text x="18" y="30" font-size="11" font-weight="700" fill="#5cead4">02 · VERIFY</text>
+      <text x="18" y="52" font-size="15" font-weight="650" fill="#f3f5fa">Ed25519 Signature</text>
+      <text x="18" y="70" font-size="11.5" fill="#8b95a5">Tampered DMGs auto-rejected</text>
+    </g>
+
+    <!-- Node 3 -->
+    <g transform="translate(598, 62)">
+      <rect width="240" height="84" rx="14" fill="#12141a" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="18" y="30" font-size="11" font-weight="700" fill="#5cead4">03 · SWAP</text>
+      <text x="18" y="52" font-size="15" font-weight="650" fill="#f3f5fa">In-Place Relaunch</text>
+      <text x="18" y="70" font-size="11.5" fill="#8b95a5">Native Liquid Glass popup UI</text>
+    </g>
+
+    <!-- Node 4 -->
+    <g transform="translate(876, 62)">
+      <rect width="240" height="84" rx="14" fill="#111d1a" stroke="#2ecc8f" stroke-opacity="0.38"/>
+      <text x="18" y="30" font-size="11" font-weight="700" fill="#4ce3a4">04 · INTACT</text>
+      <text x="18" y="52" font-size="15" font-weight="650" fill="#effff8">Permissions Kept</text>
+      <text x="18" y="70" font-size="11.5" fill="#8db4a4">FDA, license &amp; history preserved</text>
+    </g>
+  </g>
+</svg>

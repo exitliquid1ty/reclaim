@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Reclaim — Native macOS Storage, PDF Studio &amp; Media Utility">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090a0e"/>
+      <stop offset="52%" stop-color="#0d1016"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+    <radialGradient id="ambientTeal" cx="0.22" cy="0.52" r="0.52">
+      <stop offset="0%" stop-color="#0fd8c4" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#0aa89e" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientRight" cx="0.86" cy="0.25" r="0.44">
+      <stop offset="0%" stop-color="#7ef9d4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f4fa" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#f2f4fa" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#7ef9d4" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0fd8c4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8cfbe0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0fd8c4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="plate1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f61"/>
+      <stop offset="100%" stop-color="#043f42"/>
+    </linearGradient>
+    <linearGradient id="plate2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ac2b0"/>
+      <stop offset="100%" stop-color="#057c77"/>
+    </linearGradient>
+    <linearGradient id="plate3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8ffea"/>
+      <stop offset="55%" stop-color="#3de7ce"/>
+      <stop offset="100%" stop-color="#0bb3a2"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="378" rx="26"/>
+    </clipPath>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#ambientTeal)"/>
+    <rect width="1200" height="380" fill="url(#ambientRight)"/>
+
+    <!-- Subtle top scanning shimmer -->
+    <rect x="-320" y="0" width="320" height="2" fill="url(#scanLine)">
+      <animate attributeName="x" values="-320;1240;-320" keyTimes="0;0.55;1" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Floating isometric 3-plate Reclaim mark -->
+    <g transform="translate(155, 194)">
+      <!-- Shadow ellipse -->
+      <ellipse cx="0" cy="86" rx="74" ry="18" fill="#000000" opacity="0.48">
+        <animate attributeName="rx" values="74;66;74" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+      </ellipse>
+
+      <!-- Bottom plate -->
+      <g transform="translate(0, 34)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0;0,5;0,0" dur="4.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+          <g transform="scale(1, 0.52) rotate(45)">
+            <rect x="-56" y="-56" width="112" height="112" rx="22" fill="url(#plate1)" stroke="#1cd9c4" stroke-opacity="0.45" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Middle plate -->
+      <g transform="translate(0, 2)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="4.2s" begin="0.18s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+          <g transform="scale(1, 0.52) rotate(45)">
+            <rect x="-56" y="-56" width="112" height="112" rx="22" fill="url(#plate2)" stroke="#7ef9d4" stroke-opacity="0.62" stroke-width="2"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Top specular plate -->
+      <g transform="translate(0, -30)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="4.2s" begin="0.34s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+          <g transform="scale(1, 0.52) rotate(45)">
+            <rect x="-56" y="-56" width="112" height="112" rx="22" fill="url(#plate3)" stroke="#e4fff8" stroke-opacity="0.88" stroke-width="2.2"/>
+            <rect x="-46" y="-46" width="92" height="92" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.36" stroke-width="1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Live telemetry pill -->
+    <g transform="translate(306, 86)">
+      <rect width="236" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="17" cy="15" r="4" fill="#3de7ce">
+        <animate attributeName="opacity" values="1;0.38;1" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="30" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12" font-weight="600" letter-spacing="0.03em" fill="#d7faf2">v1.0.01 · Signed macOS Release</text>
+    </g>
+
+    <!-- Main headline -->
+    <text x="304" y="176" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="72" font-weight="700" letter-spacing="-0.035em" fill="#f5f7fb">Reclaim</text>
+
+    <!-- Subtitle -->
+    <text x="306" y="218" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="21.5" font-weight="400" letter-spacing="-0.01em" fill="#a8b1be">The native Mac utility for storage cleanup, PDF Studio &amp; media.</text>
+    <text x="306" y="246" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="15.5" font-weight="400" fill="#768191">100% local processing · Apple Silicon native · Built in Swift 6 &amp; Liquid Glass</text>
+
+    <!-- Feature pills row -->
+    <g transform="translate(306, 282)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12.5" font-weight="500">
+      <rect x="0" y="0" width="128" height="32" rx="16" fill="#0fd8c4" fill-opacity="0.11" stroke="#0fd8c4" stroke-opacity="0.28"/>
+      <text x="64" y="20.5" text-anchor="middle" fill="#a7fff0">APFS Storage</text>
+
+      <rect x="138" y="0" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="204" y="20.5" text-anchor="middle" fill="#d9dfe8">PDFium Studio</text>
+
+      <rect x="280" y="0" width="122" height="32" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="341" y="20.5" text-anchor="middle" fill="#d9dfe8">AI BG Cutout</text>
+
+      <rect x="412" y="0" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="478" y="20.5" text-anchor="middle" fill="#d9dfe8">Finder Actions</text>
+
+      <rect x="554" y="0" width="126" height="32" rx="16" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="617" y="20.5" text-anchor="middle" fill="#d9dfe8">19 Currencies</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="378" rx="26" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+</svg>

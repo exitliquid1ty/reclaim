@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 220" width="1160" height="220" role="img" aria-label="Reclaim 4-Tier Safety Pipeline">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#07080b"/>
+    </linearGradient>
+    <linearGradient id="pulseBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0fd8c4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6ffbe1" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0fd8c4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="trackClip"><rect x="44" y="162" width="1072" height="8" rx="4"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1158" height="218" rx="22" fill="url(#sbg)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+  <text x="44" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em" fill="#8b95a5">TRASH-FIRST SAFETY ARCHITECTURE · ZERO SILENT DELETIONS</text>
+
+  <!-- 4 Cards -->
+  <g transform="translate(44, 62)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif">
+    <!-- 1. Safe -->
+    <g>
+      <rect width="248" height="82" rx="14" fill="#12211c" stroke="#2ecc8f" stroke-opacity="0.38"/>
+      <circle cx="24" cy="28" r="5" fill="#32d598">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="38" y="33" font-size="15" font-weight="650" fill="#e9fff6">Safe</text>
+      <text x="20" y="57" font-size="12" fill="#9bc2b3">Recomputable caches, DerivedData</text>
+      <text x="20" y="73" font-size="11" fill="#6d9989">Moves to Trash · Auto-rebuilds</text>
+    </g>
+
+    <!-- 2. Review -->
+    <g transform="translate(274, 0)">
+      <rect width="248" height="82" rx="14" fill="#1b1c12" stroke="#f0b63e" stroke-opacity="0.38"/>
+      <circle cx="24" cy="28" r="5" fill="#f5c04e">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="38" y="33" font-size="15" font-weight="650" fill="#fff8e8">Review</text>
+      <text x="20" y="57" font-size="12" fill="#cbbda0">App leftovers, old downloads, ISOs</text>
+      <text x="20" y="73" font-size="11" fill="#9e8f72">Preview &amp; inspect before removing</text>
+    </g>
+
+    <!-- 3. Caution -->
+    <g transform="translate(548, 0)">
+      <rect width="248" height="82" rx="14" fill="#231416" stroke="#ff6359" stroke-opacity="0.40"/>
+      <circle cx="24" cy="28" r="5" fill="#ff6b61">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="1.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="38" y="33" font-size="15" font-weight="650" fill="#ffeceb">Caution</text>
+      <text x="20" y="57" font-size="12" fill="#cba29f">VMs, Docker disks, simulators</text>
+      <text x="20" y="73" font-size="11" fill="#a27471">Explicit confirm · Never auto-checked</text>
+    </g>
+
+    <!-- 4. Protected -->
+    <g transform="translate(822, 0)">
+      <rect width="250" height="82" rx="14" fill="#111820" stroke="#4ea3ff" stroke-opacity="0.38"/>
+      <circle cx="24" cy="28" r="5" fill="#5daeff">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="38" y="33" font-size="15" font-weight="650" fill="#e9f4ff">Protected</text>
+      <text x="20" y="57" font-size="12" fill="#9eb5ca">/, /System, /Applications, ~/Library</text>
+      <text x="20" y="73" font-size="11" fill="#6d89a5">Hard-blocked by SafetyPolicy</text>
+    </g>
+  </g>
+
+  <!-- Animated progress rail -->
+  <rect x="44" y="162" width="1072" height="8" rx="4" fill="#ffffff" fill-opacity="0.06"/>
+  <g clip-path="url(#trackClip)">
+    <rect x="240" y="162" width="260" height="8" fill="url(#pulseBar)">
+      <animate attributeName="x" values="-260;1160" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="44" y="194" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12" fill="#7c8798">One-click Trash Recovery receipts in Logs &amp; Trash · Symlink-safe ZIP backup · POSIX FTS_PHYSICAL | FTS_XDEV scan engine</text>
+</svg>
