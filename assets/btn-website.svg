@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 44" width="164" height="44" role="img" aria-label="Visit Website">
+  <defs>
+    <linearGradient id="darkEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="darkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1c22"/>
+      <stop offset="100%" stop-color="#111216"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="163" height="43" rx="21.5" fill="url(#darkFill)" stroke="url(#darkEdge)" stroke-width="1"/>
+  <text x="72" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14" font-weight="550" letter-spacing="-0.01em" fill="#eef1f6">Visit Website</text>
+  <path d="M126 26 L134 18 M128 18 H134 V24" fill="none" stroke="#c8d0dc" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

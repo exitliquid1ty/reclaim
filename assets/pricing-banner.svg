@@ -1,66 +1,273 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 280" width="1160" height="280" role="img" aria-label="Reclaim Pricing — 7-Day Free Trial, Monthly, 3 Months, Yearly">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 492" width="1120" height="492" role="img" aria-label="Reclaim Pricing — Monthly $3.99, 3 Months $9.99, Yearly $29.99">
   <defs>
-    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b0c10"/>
-      <stop offset="100%" stop-color="#07080b"/>
+    <!-- Card 1: Monthly — Matte Obsidian -->
+    <linearGradient id="flatBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e0f14"/>
+      <stop offset="100%" stop-color="#07080c"/>
     </linearGradient>
-    <linearGradient id="yearCard" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#112320"/>
-      <stop offset="100%" stop-color="#0a0e12"/>
+    <radialGradient id="flatGlow" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flatBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafd"/>
+      <stop offset="100%" stop-color="#dce2f0"/>
     </linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+
+    <!-- Card 2: 3 Months — Cobalt-Blue Obsidian -->
+    <linearGradient id="coolBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d18"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="coolGlowTop" cx="22%" cy="8%" r="78%">
+      <stop offset="0%" stop-color="#2c6ce0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2c6ce0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolGlowBot" cx="14%" cy="106%" r="72%">
+      <stop offset="0%" stop-color="#3886ff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3886ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coolPrice" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#1b6dff"/>
+      <stop offset="54%" stop-color="#74b2ff"/>
+      <stop offset="100%" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="coolMeter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1b6dff"/>
+      <stop offset="68%" stop-color="#74b2ff"/>
+      <stop offset="100%" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="coolBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#256eff"/>
+      <stop offset="100%" stop-color="#0d44e2"/>
+    </linearGradient>
+    <radialGradient id="coolBtnHi" cx="88%" cy="50%" r="85%">
+      <stop offset="0%" stop-color="#3ae0ff" stop-opacity="0.95"/>
+      <stop offset="44%" stop-color="#1c88ff" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#1c88ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card 3: Yearly — Burnt-Amber Espresso Obsidian -->
+    <linearGradient id="warmBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#180c06"/>
+      <stop offset="100%" stop-color="#0a0503"/>
+    </linearGradient>
+    <radialGradient id="warmGlowMid" cx="88%" cy="42%" r="82%">
+      <stop offset="0%" stop-color="#a44012" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#a44012" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmGlowBot" cx="88%" cy="104%" r="72%">
+      <stop offset="0%" stop-color="#d66024" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#d66024" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="warmPrice" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#a84214"/>
+      <stop offset="52%" stop-color="#e07b42"/>
+      <stop offset="100%" stop-color="#fff2e8"/>
+    </linearGradient>
+    <linearGradient id="warmMeter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a84214"/>
+      <stop offset="68%" stop-color="#e07b42"/>
+      <stop offset="100%" stop-color="#fff2e8"/>
+    </linearGradient>
+    <linearGradient id="warmBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d86522"/>
+      <stop offset="100%" stop-color="#963810"/>
+    </linearGradient>
+    <radialGradient id="warmBtnHi" cx="88%" cy="50%" r="85%">
+      <stop offset="0%" stop-color="#ffbe85" stop-opacity="0.95"/>
+      <stop offset="44%" stop-color="#e06f2c" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#e06f2c" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="btnSheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#9cffe8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="yearClip">
-      <rect x="780" y="58" width="336" height="176" rx="18"/>
-    </clipPath>
+
+    <clipPath id="flatClip"><rect x="0" y="0" width="360" height="476" rx="18"/></clipPath>
+    <clipPath id="coolClip"><rect x="380" y="0" width="360" height="476" rx="18"/></clipPath>
+    <clipPath id="warmClip"><rect x="760" y="0" width="360" height="476" rx="18"/></clipPath>
+    <clipPath id="warmBtnClip"><rect x="784" y="380" width="312" height="46" rx="23"/></clipPath>
+    <clipPath id="coolBtnClip"><rect x="404" y="380" width="312" height="46" rx="23"/></clipPath>
   </defs>
 
-  <rect x="1" y="1" width="1158" height="278" rx="22" fill="url(#pbg)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-  <text x="44" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="13" font-weight="600" letter-spacing="0.06em" fill="#8b95a5">SIMPLE PRICING · 7-DAY FULL-FEATURE TRIAL · NO CREDIT CARD REQUIRED</text>
-
-  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif">
-    <!-- Monthly -->
-    <g transform="translate(44, 58)">
-      <rect width="340" height="176" rx="18" fill="#121419" stroke="#ffffff" stroke-opacity="0.13"/>
-      <text x="24" y="36" font-size="16" font-weight="600" fill="#eef1f6">Monthly</text>
-      <text x="24" y="92" font-size="44" font-weight="700" letter-spacing="-0.03em" fill="#ffffff">$3.99</text>
-      <text x="148" y="92" font-size="15" fill="#8892a2">/ mo</text>
-      <text x="24" y="122" font-size="13" fill="#8892a2">Flexible billing · Cancel anytime</text>
-      <text x="24" y="150" font-size="12.5" fill="#5cead4">₹299 · €3.99 · £2.99 · CA$4.99</text>
-    </g>
-
-    <!-- 3 Months -->
-    <g transform="translate(410, 58)">
-      <rect width="344" height="176" rx="18" fill="#121419" stroke="#ffffff" stroke-opacity="0.17"/>
-      <text x="24" y="36" font-size="16" font-weight="600" fill="#eef1f6">3 Months</text>
-      <rect x="242" y="19" width="78" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
-      <text x="281" y="35" text-anchor="middle" font-size="11.5" font-weight="600" fill="#d8e0eb">Save 17%</text>
-      <text x="24" y="92" font-size="44" font-weight="700" letter-spacing="-0.03em" fill="#ffffff">$9.99</text>
-      <text x="148" y="92" font-size="15" fill="#8892a2">/ 3 mo</text>
-      <text x="24" y="122" font-size="13" fill="#8892a2">$3.33/mo billed quarterly</text>
-      <text x="24" y="150" font-size="12.5" fill="#5cead4">₹749 · €9.99 · £7.49 · CA$12.49</text>
-    </g>
-
-    <!-- Yearly (Highlighted) -->
-    <g>
-      <rect x="780" y="58" width="336" height="176" rx="18" fill="url(#yearCard)" stroke="#3de7ce" stroke-opacity="0.58" stroke-width="1.3"/>
-      <g clip-path="url(#yearClip)">
-        <rect x="520" y="58" width="160" height="176" transform="skewX(-18)" fill="url(#sheen)">
-          <animate attributeName="x" values="460;1320" dur="4.2s" repeatCount="indefinite"/>
-        </rect>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', sans-serif">
+    <!-- ============ CARD 1: MONTHLY (MATTE OBSIDIAN) ============ -->
+    <g transform="translate(0, 8)">
+      <g clip-path="url(#flatClip)">
+        <rect x="0" y="0" width="360" height="476" rx="18" fill="url(#flatBg)"/>
+        <rect x="0" y="0" width="360" height="240" fill="url(#flatGlow)"/>
       </g>
-      <text x="804" y="94" font-size="16" font-weight="650" fill="#f3fffc">Yearly</text>
-      <rect x="1008" y="77" width="84" height="24" rx="12" fill="#18cbb8" fill-opacity="0.22" stroke="#4ff5de" stroke-opacity="0.55"/>
-      <text x="1050" y="93" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a2ffee">Save 37%</text>
-      <text x="804" y="150" font-size="44" font-weight="700" letter-spacing="-0.03em" fill="#ffffff">$29.99</text>
-      <text x="954" y="150" font-size="15" fill="#9bc2bc">/ yr</text>
-      <text x="804" y="180" font-size="13" fill="#a4c2be">$2.50/mo · Best value · Priority updates</text>
-      <text x="804" y="208" font-size="12.5" fill="#6ffbe1">₹2,299 · €29.99 · £24.99 · CA$39.99</text>
+      <rect x="0.5" y="0.5" width="359" height="475" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/>
+      <line x1="18" y1="1" x2="342" y2="1" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+      <!-- Title & Badge -->
+      <text x="24" y="45" font-size="20" font-weight="600" letter-spacing="-0.028em" fill="#f4f6fc">Monthly</text>
+      <rect x="275" y="25" width="61" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.11"/>
+      <text x="305.5" y="40.5" text-anchor="middle" font-size="10.5" font-weight="500" fill="#c8cedc">Flexible</text>
+
+      <!-- Price -->
+      <text x="24" y="106" font-size="48" font-weight="600" letter-spacing="-0.048em" fill="#f4f6fc">$3.99<tspan dx="7" font-size="12.5" font-weight="400" letter-spacing="0" fill="#848ca2">/ mo</tspan></text>
+
+      <!-- Desc -->
+      <text x="24" y="134" font-size="13" fill="#8d95aa">Full access on one Mac. Cancel anytime</text>
+      <text x="24" y="153" font-size="13" fill="#8d95aa">in one click via Polar.</text>
+
+      <!-- Meter -->
+      <text x="24" y="185" font-size="11.5" fill="#848da6">Billing cadence</text>
+      <text x="336" y="185" text-anchor="end" font-size="11.5" font-weight="500" fill="#eef2fc">Billed monthly</text>
+      <rect x="24" y="194" width="312" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.08"/>
+      <rect x="24" y="194" width="312" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.22"/>
+
+      <line x1="24" y1="217" x2="336" y2="217" stroke="#ffffff" stroke-opacity="0.08"/>
+
+      <!-- Checklist -->
+      <g font-size="13" fill="#cbd2e2">
+        <path d="M25.5 242 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#9ea6bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="246">Find large files and hidden caches</text>
+        <path d="M25.5 270 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#9ea6bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="274">Review leftovers and uninstall apps</text>
+        <path d="M25.5 298 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#9ea6bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="302">Edit PDFs and arrange print layouts</text>
+        <path d="M25.5 326 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#9ea6bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="330">Convert and resize photos in batches</text>
+        <path d="M25.5 354 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#9ea6bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="45" y="358">Trim videos right from Finder</text>
+      </g>
+
+      <!-- CTA -->
+      <rect x="24" y="380" width="312" height="46" rx="23" fill="url(#flatBtn)" stroke="#ffffff" stroke-opacity="0.72"/>
+      <text x="171" y="408" text-anchor="middle" font-size="13.75" font-weight="600" letter-spacing="-0.018em" fill="#0a0c12">Choose Monthly</text>
+      <path d="M234 403 h10 M240 398.5 l4.5 4.5 l-4.5 4.5" fill="none" stroke="#0a0c12" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="180" y="451" text-anchor="middle" font-size="11.5" fill="#7c8499">Charged upfront · Cancel anytime.</text>
+    </g>
+
+    <!-- ============ CARD 2: 3 MONTHS (COBALT-BLUE OBSIDIAN) ============ -->
+    <g transform="translate(0, 8)">
+      <g clip-path="url(#coolClip)">
+        <rect x="380" y="0" width="360" height="476" rx="18" fill="url(#coolBg)"/>
+        <rect x="380" y="0" width="360" height="476" fill="url(#coolGlowTop)"/>
+        <rect x="380" y="0" width="360" height="476" fill="url(#coolGlowBot)"/>
+        <!-- Subtle etched right-facing relief chevron -->
+        <g transform="translate(642, 178) scale(1.3)" fill="#bcd4ff" fill-opacity="0.075">
+          <animateTransform attributeName="transform" type="translate" values="642,178;648,178;642,178" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" additive="replace"/>
+          <path transform="scale(1.3)" d="M18 14a10 10 0 0 1 13.8-2.6l72 48a10 10 0 0 1 0 16.6l-72 48A10 10 0 0 1 16 115.6V91.2a8 8 0 0 1 3.6-6.7L59.4 60 19.6 35.5A8 8 0 0 1 16 28.8V14h2Z"/>
+        </g>
+        <rect x="380.5" y="0.5" width="359" height="475" rx="17.5" fill="none" stroke="#b0ccff" stroke-opacity="0.22" stroke-width="1"/>
+        <line x1="398" y1="1" x2="722" y2="1" stroke="#d2e4ff" stroke-opacity="0.20" stroke-width="1"/>
+
+        <!-- Title & Badge -->
+        <text x="404" y="45" font-size="20" font-weight="600" letter-spacing="-0.028em" fill="#f4f6fc">3 Months</text>
+        <rect x="647" y="25" width="69" height="23" rx="11.5" fill="#3e94ff" fill-opacity="0.20" stroke="#84baff" stroke-opacity="0.38"/>
+        <text x="681.5" y="40.5" text-anchor="middle" font-size="10.5" font-weight="500" fill="#eaf3ff">Save 17%</text>
+
+        <!-- Price -->
+        <text x="404" y="106" font-size="48" font-weight="600" letter-spacing="-0.048em" fill="url(#coolPrice)">$9.99<tspan dx="7" font-size="12.5" font-weight="400" letter-spacing="0" fill="#848ca2">/ 3 mo</tspan></text>
+
+        <!-- Desc -->
+        <text x="404" y="134" font-size="13" fill="#8d95aa">Seasonal access to all 15 tools at a</text>
+        <text x="404" y="153" font-size="13" fill="#8d95aa">lower quarterly rate on one Mac.</text>
+
+        <!-- Meter -->
+        <text x="404" y="185" font-size="11.5" fill="#848da6">Equivalent monthly</text>
+        <text x="716" y="185" text-anchor="end" font-size="11.5" font-weight="500" fill="#eef2fc">$3.33 / mo</text>
+        <rect x="404" y="194" width="312" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.08"/>
+        <rect x="404" y="194" width="259" height="3.5" rx="1.75" fill="url(#coolMeter)"/>
+
+        <line x1="404" y1="217" x2="716" y2="217" stroke="#ffffff" stroke-opacity="0.08"/>
+
+        <!-- Checklist -->
+        <g font-size="13" fill="#cbd2e2">
+          <path d="M405.5 242 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#74b2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="425" y="246">Find large files and hidden caches</text>
+          <path d="M405.5 270 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#74b2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="425" y="274">Review leftovers and uninstall apps</text>
+          <path d="M405.5 298 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#74b2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="425" y="302">Edit PDFs and arrange print layouts</text>
+          <path d="M405.5 326 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#74b2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="425" y="330">Convert and resize photos in batches</text>
+          <path d="M405.5 354 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#74b2ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="425" y="358">Trim videos right from Finder</text>
+        </g>
+
+        <!-- CTA -->
+        <g clip-path="url(#coolBtnClip)">
+          <rect x="404" y="380" width="312" height="46" rx="23" fill="url(#coolBtn)"/>
+          <rect x="404" y="380" width="312" height="46" rx="23" fill="url(#coolBtnHi)"/>
+          <rect x="310" y="372" width="110" height="62" transform="skewX(-18)" fill="url(#btnSheen)">
+            <animate attributeName="x" values="280;840;840" keyTimes="0;0.34;1" dur="5.8s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <rect x="404.5" y="380.5" width="311" height="45" rx="22.5" fill="none" stroke="#82d6ff" stroke-opacity="0.52"/>
+        <text x="550" y="408" text-anchor="middle" font-size="13.75" font-weight="600" letter-spacing="-0.018em" fill="#ffffff">Choose 3 Months</text>
+        <path d="M617 403 h10 M623 398.5 l4.5 4.5 l-4.5 4.5" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="560" y="451" text-anchor="middle" font-size="11.5" fill="#7c8499">vs 3 × $3.99. Charged upfront.</text>
+      </g>
+    </g>
+
+    <!-- ============ CARD 3: YEARLY (BURNT-AMBER ESPRESSO OBSIDIAN) ============ -->
+    <g transform="translate(0, 8)">
+      <g clip-path="url(#warmClip)">
+        <rect x="760" y="0" width="360" height="476" rx="18" fill="url(#warmBg)"/>
+        <rect x="760" y="0" width="360" height="476" fill="url(#warmGlowMid)"/>
+        <rect x="760" y="0" width="360" height="476" fill="url(#warmGlowBot)"/>
+        <!-- Subtle etched left-facing relief chevron -->
+        <g transform="translate(702, 178)" fill="#ffc69e" fill-opacity="0.075">
+          <animateTransform attributeName="transform" type="translate" values="702,178;696,178;702,178" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" additive="replace"/>
+          <path transform="scale(1.3)" d="M102 14a10 10 0 0 0-13.8-2.6l-72 48a10 10 0 0 0 0 16.6l72 48A10 10 0 0 0 104 115.6V91.2a8 8 0 0 0-3.6-6.7L60.6 60l39.8-24.5a8 8 0 0 0 3.6-6.7V14h-2Z"/>
+        </g>
+        <rect x="760.5" y="0.5" width="359" height="475" rx="17.5" fill="none" stroke="#ffc092" stroke-opacity="0.22" stroke-width="1"/>
+        <line x1="778" y1="1" x2="1102" y2="1" stroke="#ffceaa" stroke-opacity="0.18" stroke-width="1"/>
+
+        <!-- Title & Badge -->
+        <text x="784" y="45" font-size="20" font-weight="600" letter-spacing="-0.028em" fill="#f4f6fc">Yearly</text>
+        <rect x="962" y="25" width="134" height="23" rx="11.5" fill="#e07b42" fill-opacity="0.22" stroke="#ffc092" stroke-opacity="0.40"/>
+        <text x="1029" y="40.5" text-anchor="middle" font-size="10.5" font-weight="500" fill="#ffefe3">Best value · Save 37%</text>
+
+        <!-- Price -->
+        <text x="784" y="106" font-size="48" font-weight="600" letter-spacing="-0.048em" fill="url(#warmPrice)">$29.99<tspan dx="7" font-size="12.5" font-weight="400" letter-spacing="0" fill="#ebdad0" fill-opacity="0.6">/ yr</tspan></text>
+
+        <!-- Desc -->
+        <text x="784" y="134" font-size="13" fill="#ebded4" fill-opacity="0.68">Lowest price for every tool and every</text>
+        <text x="784" y="153" font-size="13" fill="#ebded4" fill-opacity="0.68">Sparkle update on one Mac.</text>
+
+        <!-- Meter -->
+        <text x="784" y="185" font-size="11.5" fill="#ebdace" fill-opacity="0.62">Equivalent monthly</text>
+        <text x="1096" y="185" text-anchor="end" font-size="11.5" font-weight="500" fill="#eef2fc">$2.50 / mo</text>
+        <rect x="784" y="194" width="312" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.08"/>
+        <rect x="784" y="194" width="197" height="3.5" rx="1.75" fill="url(#warmMeter)"/>
+
+        <line x1="784" y1="217" x2="1096" y2="217" stroke="#ffc69e" stroke-opacity="0.11"/>
+
+        <!-- Checklist -->
+        <g font-size="13" fill="#f2e8e0" fill-opacity="0.86">
+          <path d="M785.5 242 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#e8915c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="805" y="246">Everything in Monthly &amp; 3 Months</text>
+          <path d="M785.5 270 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#e8915c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="805" y="274">All 15 native Mac tools included</text>
+          <path d="M785.5 298 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#e8915c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="805" y="302">Automatic signed updates via Sparkle</text>
+          <path d="M785.5 326 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#e8915c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="805" y="330">One key, movable between Macs</text>
+          <path d="M785.5 354 l3.2 3.2 l6.4 -7.2" fill="none" stroke="#e8915c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="805" y="358">100% local processing — zero uploads</text>
+        </g>
+
+        <!-- CTA -->
+        <g clip-path="url(#warmBtnClip)">
+          <rect x="784" y="380" width="312" height="46" rx="23" fill="url(#warmBtn)"/>
+          <rect x="784" y="380" width="312" height="46" rx="23" fill="url(#warmBtnHi)"/>
+          <rect x="690" y="372" width="110" height="62" transform="skewX(-18)" fill="url(#btnSheen)">
+            <animate attributeName="x" values="660;1220;1220" keyTimes="0;0.34;1" dur="5.8s" begin="1.1s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+        <rect x="784.5" y="380.5" width="311" height="45" rx="22.5" fill="none" stroke="#ffcea8" stroke-opacity="0.48"/>
+        <text x="931" y="408" text-anchor="middle" font-size="13.75" font-weight="600" letter-spacing="-0.018em" fill="#fff8f2">Choose Yearly</text>
+        <path d="M989 403 h10 M995 398.5 l4.5 4.5 l-4.5 4.5" fill="none" stroke="#fff8f2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="940" y="451" text-anchor="middle" font-size="11.5" fill="#ebdad0" fill-opacity="0.54">vs 12 × $3.99. Charged upfront.</text>
+      </g>
     </g>
   </g>
-
-  <text x="44" y="259" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="12" fill="#7c8798">19 auto-detected currencies with .99 / 99 regional rounding · 1 Mac per key (deactivate &amp; move anytime) · Taxes handled by Polar.sh</text>
 </svg>
