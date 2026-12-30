@@ -2,28 +2,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Reclaim Updates</title>
-        <link>https://reclaimmac.pages.dev</link>
-        <description>Signed release updates for Reclaim on macOS.</description>
-        <language>en</language>
         <item>
             <title>Reclaim v1.0.01</title>
-            <pubDate>Wed, 30 Dec 2026 16:19:07 +0530</pubDate>
+            <pubDate>Wed, 30 Dec 2026 16:31:03 +0530</pubDate>
             <description><![CDATA[
                 <ul>
-                    <li>New native Liquid Glass opening animation on foreground launch.</li>
-                    <li>Redesigned Per-Core Activity with verified Apple Silicon Efficiency and Performance core clustering and smooth vector bars.</li>
-                    <li>Custom Liquid Glass OTA update popup powered by Sparkle 2 Ed25519 signing, plus Settings auto-check and auto-download controls.</li>
-                    <li>Structured error code catalog (REC-101 to REC-506) with privacy-safe local error log and one-click diagnostic copy.</li>
-                    <li>Privacy-first PostHog analytics hook with an instant opt-out toggle in Settings → Privacy.</li>
-                    <li>Redesigned monochrome Settings window, live-motion Tools hub cards, calmer Light Mode surfaces, and smoother Storage Overview scrolling.</li>
+                    <li>New cinematic 3-plate isometric Liquid Glass opening animation with kinetic RECLAIM lockup.</li>
+                    <li>Redesigned Per-Core Activity with verified Apple Silicon Efficiency &amp; Performance core clustering and smooth vector bars.</li>
+                    <li>Custom Liquid Glass OTA update popup powered by Sparkle 2 Ed25519 signing.</li>
+                    <li>Structured error code catalog (REC-101 to REC-506) with sanitized local error log and one-click diagnostic copy.</li>
+                    <li>Privacy-first PostHog analytics (opt-out toggle in Settings → Privacy; session replay and autocapture off).</li>
+                    <li>Redesigned monochrome Settings window, live-motion Tools hub cards, calmer Light Mode, and smoother Storage Overview scrolling.</li>
                     <li>Custom Retina drag-to-Applications DMG installer.</li>
                 </ul>
             ]]></description>
-            <sparkle:version>2</sparkle:version>
+
+            <sparkle:version>3</sparkle:version>
             <sparkle:shortVersionString>1.0.01</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="18711895" type="application/octet-stream" sparkle:edSignature="EZh6UlEo5tS7gqR+Q9seoUhxijBhcSLH1ONFQHvTGUWptQD4Qud/EgzdmoiadBvGv98rlZvgSA86CCmj9LTpAA=="/>
+            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="18768005" type="application/octet-stream" sparkle:edSignature="3hnUxRCVVwzSrp95amQyaeXGj1YNVbjpSwodleg29JPxEh8Q6pA0bVegDr5rcfdRZK8N5o2YIKnOlQGO8hLdBQ=="/>
         </item>
     </channel>
 </rss>
