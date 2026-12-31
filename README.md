@@ -5,7 +5,7 @@
   <br /><br />
 
   <p>
-    <a href="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.02/Reclaim-v1.0.02-arm64.dmg"><img src="./assets/btn-download.svg" alt="Download for Mac" height="42" /></a>&#160;&#160;<a href="https://reclaimmac.pages.dev"><img src="./assets/btn-website.svg" alt="Visit Website" height="42" /></a>&#160;&#160;<a href="https://reclaimmac.pages.dev/pricing"><img src="./assets/btn-pricing.svg" alt="View Pricing" height="42" /></a>&#160;&#160;<a href="https://reclaimmac.pages.dev/tools"><img src="./assets/btn-tools.svg" alt="Explore Tools" height="42" /></a>
+    <a href="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg"><img src="./assets/btn-download.svg" alt="Download for Mac" height="42" /></a>&#160;&#160;<a href="https://reclaimmac.pages.dev"><img src="./assets/btn-website.svg" alt="Visit Website" height="42" /></a>&#160;&#160;<a href="https://reclaimmac.pages.dev/pricing"><img src="./assets/btn-pricing.svg" alt="View Pricing" height="42" /></a>&#160;&#160;<a href="https://reclaimmac.pages.dev/tools"><img src="./assets/btn-tools.svg" alt="Explore Tools" height="42" /></a>
   </p>
 
   <p>
