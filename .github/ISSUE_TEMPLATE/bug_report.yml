@@ -7,7 +7,7 @@ body:
     id: version
     attributes:
       label: Reclaim Version
-      placeholder: "e.g. 1.0.0 (1)"
+      placeholder: "e.g. 1.0.02 (5)"
     validations:
       required: true
   - type: input

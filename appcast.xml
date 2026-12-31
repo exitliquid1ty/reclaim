@@ -3,25 +3,23 @@
     <channel>
         <title>Reclaim Updates</title>
         <item>
-            <title>Reclaim v1.0.01</title>
-            <pubDate>Wed, 30 Dec 2026 16:34:43 +0530</pubDate>
+            <title>Reclaim v1.0.02</title>
+            <pubDate>Thu, 31 Dec 2026 14:01:59 +0530</pubDate>
             <description><![CDATA[
                 <ul>
-                    <li>New cinematic 3-plate isometric Liquid Glass opening animation over live native desktop frosted blur.</li>
-                    <li>Redesigned Per-Core Activity with verified Apple Silicon Efficiency &amp; Performance core clustering and smooth vector bars.</li>
-                    <li>Custom Liquid Glass OTA update popup powered by Sparkle 2 Ed25519 signing.</li>
-                    <li>Structured error code catalog (REC-101 to REC-506) with sanitized local error log and one-click diagnostic copy.</li>
-                    <li>Privacy-first PostHog analytics (opt-out toggle in Settings → Privacy; session replay and autocapture off).</li>
-                    <li>Redesigned monochrome Settings window, live-motion Tools hub cards, calmer Light Mode, and smoother Storage Overview scrolling.</li>
-                    <li>Custom Retina drag-to-Applications DMG installer.</li>
+                    <li>Fixed the blank floating Liquid Glass pill in Video Trim on macOS 26/27 by swapping to a native AVPlayerLayer surface without reloading 4K playback.</li>
+                    <li>Fixed the Explorer sizing crash when opening folders and added global error &amp; crash recovery (REC-101 to REC-903) with sanitized local logs and direct Send Report.</li>
+                    <li>Refined Archive Studio (ZIP/7Z/TAR.GZ) and drag-and-drop zones across the menu bar and Tools hub.</li>
+                    <li>Aligned Settings → Privacy with cookieless TelemetryDeck analytics (opt-out) and Sentry diagnostic reporting.</li>
+                    <li>Custom Retina drag-to-Applications DMG installer and direct website downloads.</li>
                 </ul>
             ]]></description>
 
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.01</sparkle:shortVersionString>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.02</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="18769843" type="application/octet-stream" sparkle:edSignature="v/KhRYFIeY9eaT4vlu9YjCz8HEpHArJFt2aqQ5LisrDtI4KjwsKZDtYfyIgeR9aP5/q5u3lajDOcYeeSdpcICQ=="/>
+            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.02/Reclaim-v1.0.02-arm64.dmg" length="17525755" type="application/octet-stream" sparkle:edSignature="d23/9kYt2jvXlI1MUo4AmnOILbxPonaGPSiCb+rs9F/PhWru/akPyrEalwtH/4jpMJ3k/Qqq0Eg+bHVO2gyHDw=="/>
         </item>
     </channel>
 </rss>
