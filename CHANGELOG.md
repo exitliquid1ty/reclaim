@@ -3,6 +3,8 @@
 All notable changes to **Reclaim** for macOS are documented here.
 
 ## [1.0.01] — 2026-12-31 (Build 5)
+- **Active License & Billing Sync:** Upgraded the **Reclaim Pro** active license view with a compact plan-matched membership card, live renewal/expiry dates, cycle progress bar, copyable key, **Deactivate…**, and one-click status refresh backed by exact Polar subscription/benefit-grant syncing (fixes Monthly/3-Month keys previously showing Yearly).
+- **Popup Keyboard Shortcuts:** Added `Return`/`Enter` confirmation and window-scoped `Esc`/`⌘W` shortcuts across cleanup, uninstall, archive, print, crop, convert, PDF merge/resize, update, and error popups.
 - **Quit & Unsaved Prompt Fix:** Fixed **Quit Reclaim** failing after trial expiry or when popups/sheets are open. Any popup or document with unsaved edits is brought straight to the front, and Reclaim exits cleanly once you resolve it.
 - **Video Trim Fix:** Removed the blank floating Liquid Glass pill in Trim mode on macOS 26/27 by swapping to an `AVPlayerLayer` surface without reloading 4K playback.
 - **Stability & Crash Guard:** Fixed the Explorer sizing crash when opening folders and added global error/crash recovery (`REC-101`–`REC-903`) with sanitized local logs (`~` replaces home path) and direct in-app **Send Report**.

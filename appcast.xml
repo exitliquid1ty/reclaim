@@ -4,14 +4,15 @@
         <title>Reclaim Updates</title>
         <item>
             <title>Reclaim v1.0.01</title>
-            <pubDate>Thu, 31 Dec 2026 17:11:10 +0530</pubDate>
+            <pubDate>Thu, 31 Dec 2026 18:18:06 +0530</pubDate>
             <description><![CDATA[
                 <ul>
+                    <li>Upgraded Reclaim Pro active license view with a plan-matched membership card, live renewal/expiry dates, cycle progress bar, copyable key, Deactivate, and one-click refresh backed by exact Polar subscription &amp; benefit-grant syncing (fixes Monthly and 3-Month keys previously showing Yearly).</li>
+                    <li>Added Return/Enter confirmation and window-scoped Esc/⌘W shortcuts across cleanup, uninstall, archive, print, crop, convert, PDF merge/resize, update, and error popups.</li>
                     <li>Fixed Quit Reclaim after trial expiry and when popups or modal sheets are open; unsaved-changes prompts now come straight to the front and quit cleanly after you choose.</li>
                     <li>Fixed the blank floating Liquid Glass pill in Video Trim on macOS 26/27 by swapping to a native AVPlayerLayer surface without reloading 4K playback.</li>
                     <li>Fixed the Explorer sizing crash when opening folders and added global error &amp; crash recovery (REC-101 to REC-903) with sanitized local logs and direct Send Report.</li>
-                    <li>Refined Archive Studio (ZIP/7Z/TAR.GZ) and drag-and-drop zones across the menu bar and Tools hub.</li>
-                    <li>Aligned Settings → Privacy with cookieless TelemetryDeck analytics (opt-out) and Sentry diagnostic reporting.</li>
+                    <li>Refined Archive Studio (ZIP/7Z/TAR.GZ) and aligned Settings → Privacy with cookieless TelemetryDeck analytics (opt-out) and Sentry diagnostic reporting.</li>
                 </ul>
             ]]></description>
 
@@ -19,7 +20,7 @@
             <sparkle:shortVersionString>1.0.01</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="17531153" type="application/octet-stream" sparkle:edSignature="xG2lsGWeQ2erJz7yeIaI95wlXOoN90mKsmmfUfH9NyX7WIjPuQBQq1vRszG+8vJnGZCO/r/uFJWM4ajtjTARDw=="/>
+            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="17585238" type="application/octet-stream" sparkle:edSignature="JEVbzGA7bFeBetweaszD755kHLnPhPo4ellAGQEXLxy8J5xpqgR1eGA0aNcgsZnwR+38dMoRXXkWbzQI+FKiCQ=="/>
         </item>
     </channel>
 </rss>
