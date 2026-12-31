@@ -3,6 +3,7 @@
 All notable changes to **Reclaim** for macOS are documented here.
 
 ## [1.0.01] — 2026-12-31 (Build 5)
+- **Quit & Unsaved Prompt Fix:** Fixed **Quit Reclaim** failing after trial expiry or when popups/sheets are open. Any popup or document with unsaved edits is brought straight to the front, and Reclaim exits cleanly once you resolve it.
 - **Video Trim Fix:** Removed the blank floating Liquid Glass pill in Trim mode on macOS 26/27 by swapping to an `AVPlayerLayer` surface without reloading 4K playback.
 - **Stability & Crash Guard:** Fixed the Explorer sizing crash when opening folders and added global error/crash recovery (`REC-101`–`REC-903`) with sanitized local logs (`~` replaces home path) and direct in-app **Send Report**.
 - **Archive Studio:** Refined encrypted ZIP/7Z/TAR.GZ creation, inspection, and drag-and-drop workflows across the menu bar and Tools hub.

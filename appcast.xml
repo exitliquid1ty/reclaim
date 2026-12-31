@@ -4,14 +4,14 @@
         <title>Reclaim Updates</title>
         <item>
             <title>Reclaim v1.0.01</title>
-            <pubDate>Thu, 31 Dec 2026 14:15:20 +0530</pubDate>
+            <pubDate>Thu, 31 Dec 2026 17:11:10 +0530</pubDate>
             <description><![CDATA[
                 <ul>
+                    <li>Fixed Quit Reclaim after trial expiry and when popups or modal sheets are open; unsaved-changes prompts now come straight to the front and quit cleanly after you choose.</li>
                     <li>Fixed the blank floating Liquid Glass pill in Video Trim on macOS 26/27 by swapping to a native AVPlayerLayer surface without reloading 4K playback.</li>
                     <li>Fixed the Explorer sizing crash when opening folders and added global error &amp; crash recovery (REC-101 to REC-903) with sanitized local logs and direct Send Report.</li>
                     <li>Refined Archive Studio (ZIP/7Z/TAR.GZ) and drag-and-drop zones across the menu bar and Tools hub.</li>
                     <li>Aligned Settings → Privacy with cookieless TelemetryDeck analytics (opt-out) and Sentry diagnostic reporting.</li>
-                    <li>Native Liquid Glass launch animation, Retina drag-to-Applications DMG installer, and direct website downloads.</li>
                 </ul>
             ]]></description>
 
@@ -19,7 +19,7 @@
             <sparkle:shortVersionString>1.0.01</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="17526032" type="application/octet-stream" sparkle:edSignature="gsLWQvfpvxHql0Ce7rusd3MtRrxUNOo42DAjzEoNMQjN4s5pdcWGeUfveEYVTcokdHYgC5LphmH3+KLpjvQvBA=="/>
+            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="17531153" type="application/octet-stream" sparkle:edSignature="xG2lsGWeQ2erJz7yeIaI95wlXOoN90mKsmmfUfH9NyX7WIjPuQBQq1vRszG+8vJnGZCO/r/uFJWM4ajtjTARDw=="/>
         </item>
     </channel>
 </rss>
