@@ -4,9 +4,10 @@
         <title>Reclaim Updates</title>
         <item>
             <title>Reclaim v1.0.01</title>
-            <pubDate>Fri, 01 Jan 2027 14:31:35 +0530</pubDate>
+            <pubDate>Fri, 01 Jan 2027 19:40:36 +0530</pubDate>
             <description><![CDATA[
                 <ul>
+                    <li>Added server-driven Remote Announcements (no-update holiday greetings, notices, and tips) and Ed25519-signed Remote Control (emergency kill switch, version/build gating, device &amp; key blacklisting, and security audit logging).</li>
                     <li>Added in-app plan switching inside Reclaim Pro (Monthly, 3 Months, Yearly) scheduled for the next billing cycle with zero charge today, pending-switch status, and one-click cancellation.</li>
                     <li>Added the 4-step Interactive Spotlight Tour (Help → Interactive Spotlight Tour…) with full-window frosted blur, native Liquid Glass callouts, animated curved white arrow, and a real 256 KB practice file selection &amp; permanent-delete walkthrough.</li>
                     <li>Upgraded PDF Studio with real-time Redact styles (Blackout, Whiteout, Color, Blur), solid opaque shape fills, WYSIWYG Behind Text compositing, unified Back/Down/Up/Front layer controls, smarter floating action bar hiding/sizing, and removed redundant Cut/Fit Width inspector buttons.</li>
@@ -21,7 +22,7 @@
             <sparkle:shortVersionString>1.0.01</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="17811612" type="application/octet-stream" sparkle:edSignature="Oza7AVbqdDJoWioNIjfl9XIKdiKgC70Zy7kBePR6A5a4UoTgfJF4k/yiryk06hhkf5+pCexq2u7QR8MwQ9dZCg=="/>
+            <enclosure url="https://github.com/exitliquid1ty/reclaim/releases/download/v1.0.01/Reclaim-v1.0.01-arm64.dmg" length="17895068" type="application/octet-stream" sparkle:edSignature="c5B7WdxbTpZhoubvhr1dZGhGKEP2+d2RV6pP4ZimXC/SHP++cDLgJr0sVYwL5GLjCzhrY56iWpnfnNlajiwZBA=="/>
         </item>
     </channel>
 </rss>
