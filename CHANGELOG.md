@@ -3,6 +3,7 @@
 All notable changes to **Reclaim** for macOS are documented here.
 
 ## [1.0.01] — 2027-01-01 (Build 5)
+- **In-App Plan Switching:** Switch directly between **Monthly**, **3 Months**, and **Yearly** inside **Reclaim Pro** (`LicensePass`) with clear next-billing-cycle confirmation (**no charge today**), live scheduled-change notice, and one-click cancellation to keep your current plan — backed by Polar `next_period` scheduling and signed Ed25519 `/change-plan` responses.
 - **Interactive Spotlight Tour:** Added a 4-step guided tour (**Help → Interactive Spotlight Tour…** / **Settings → Privacy → Replay Tour**) with a full-window frosted blur cutout, native Liquid Glass callouts, animated curved white arrow, and a real 256 KB practice file using Reclaim's full selection checkbox, **Review & Clean** bar, and **Delete Permanently** sheet.
 - **PDF Studio Layers, Redact & Solid Fills:** Added real-time **Blackout / Whiteout / Color / Blur** redaction styles, solid opaque shape fills, true WYSIWYG **Behind Text** compositing, unified **Back / Down / Up / Front** layer ordering across page text, accurate top-down hit-testing, viewport-aware floating action bar sizing/hiding, and removed redundant **Cut** / **Fit Width** inspector buttons.
 - **Login Auto-Scan & Crash Fix:** Reclaim now automatically runs a quiet background storage scan on login launch, and fixed the macOS 27 `titlebarAccessoryViewControllers` appearance layout crash.
