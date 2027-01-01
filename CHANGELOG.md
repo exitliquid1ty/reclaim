@@ -2,7 +2,10 @@
 
 All notable changes to **Reclaim** for macOS are documented here.
 
-## [1.0.01] — 2026-12-31 (Build 5)
+## [1.0.01] — 2027-01-01 (Build 5)
+- **Interactive Spotlight Tour:** Added a 4-step guided tour (**Help → Interactive Spotlight Tour…** / **Settings → Privacy → Replay Tour**) with a full-window frosted blur cutout, native Liquid Glass callouts, animated curved white arrow, and a real 256 KB practice file using Reclaim's full selection checkbox, **Review & Clean** bar, and **Delete Permanently** sheet.
+- **PDF Studio Layers, Redact & Solid Fills:** Added real-time **Blackout / Whiteout / Color / Blur** redaction styles, solid opaque shape fills, true WYSIWYG **Behind Text** compositing, unified **Back / Down / Up / Front** layer ordering across page text, accurate top-down hit-testing, viewport-aware floating action bar sizing/hiding, and removed redundant **Cut** / **Fit Width** inspector buttons.
+- **Login Auto-Scan & Crash Fix:** Reclaim now automatically runs a quiet background storage scan on login launch, and fixed the macOS 27 `titlebarAccessoryViewControllers` appearance layout crash.
 - **PDF Studio Image Editing & Seamless Selection:** Improved nested Form XObject image move, resize, crop, replace, and backdrop rendering; image drags now auto-commit on release with a single `⌘Z` undo step, clicking another object no longer requires pressing **Done** first, and images can be selected directly from **Edit Text** mode.
 - **Active License & Billing Sync:** Redesigned the **Reclaim Pro** active license pass (`LicensePass`) with a compact plan-matched membership card, live renewal/expiry dates, cycle progress bar, copyable key, **Deactivate…**, and one-click status refresh backed by exact Polar subscription/benefit-grant syncing (fixes Monthly/3-Month keys previously showing Yearly).
 - **Popup Keyboard Shortcuts:** Added `Return`/`Enter` confirmation and window-scoped `Esc`/`⌘W` shortcuts across cleanup, uninstall, archive, print, crop, convert, PDF merge/resize, update, and error popups.
